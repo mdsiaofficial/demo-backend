@@ -26,7 +26,7 @@ const startServer = async () => {
     const server = app.listen(PORT || 5000, () => {
       logger.info(`🚀 Server is running on port http://localhost:${PORT}`);
       logger.info(
-        `📊 Database: ${DB_NAME || "sms_db"} on ${DB_HOST || "localhost"}`,
+        `📊 Database: ${DB_NAME || "demo_db"} on ${DB_HOST || "localhost"}`,
       );
     });
 

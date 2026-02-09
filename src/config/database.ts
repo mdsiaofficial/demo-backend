@@ -27,7 +27,7 @@ export const AppDataSource = new DataSource({
   port: parseInt(DB_PORT || "3306", 10),
   username: DB_USERNAME || "root",
   password: DB_PASSWORD || "",
-  database: DB_NAME || "sms_db",
+  database: DB_NAME || "demo_db",
   charset: "utf8mb4",
 
   // Entity configuration
